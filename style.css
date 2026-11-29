@@ -3,7 +3,7 @@
 -------------------- */
 
 :root {
-  --theme-color: #ffb6c1;
+  --theme-color:#ffb6c1;
 }
 
 * {
@@ -18,7 +18,7 @@ html, body {
 body {
   margin: 0;
   padding: 30px;
-  color: #4c1f02;
+  color:#4c1f02;
 }
 
 /* --------------------
